@@ -2,5 +2,5 @@
 - [Introduction](./Introduction)
 
 ## Contributor Guide
-- [Project Architecture](./ProjectArchitecture)
+- [Project Architecture](./Project Architecture)
 - 
