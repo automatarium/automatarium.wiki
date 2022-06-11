@@ -1,5 +1,5 @@
 ## User Guide
-- [Introduction](./UserGuide/Introduction)
+- [Introduction](./Introduction)
 
 ## Developer Guide
 - Architecture
