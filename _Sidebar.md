@@ -1,13 +1,9 @@
 ## User Guide
-Find out how to use Automatarium including advanced features!
-
 - [Introduction](./Introduction)
 - [Feature Set](./Feature-Set)
 - [Hotkeys](./Hotkeys)
 
 ## Contributor Guide
-Learn how the Automatarium project is structured, how the internals fit together and how you can best contribute :)
-
 - [Project Architecture](./Project-Architecture)
 - [Building Instructions](./Building-Instructions)
 - [Future Plans](./Future-Plans)
