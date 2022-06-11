@@ -1,7 +1,6 @@
 ## User Guide
 - [Introduction](./Introduction)
 
-## Developer Guide
-- Architecture
-- Project Components
+## Contributor Guide
+- [Project Architecture](./Project_Architecture)
 - 
