@@ -1,4 +1,5 @@
-## Simple Demo Script ##
+## Simple Demo User Testing Script ##
+
 #### Intro ####
 - Explain what automatarium is
 - Explain how we want to improve on Jflap
