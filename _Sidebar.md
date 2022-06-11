@@ -1,3 +1,4 @@
+# [Automatarium Wiki](./Home)
 ## User Guide
 - [Introduction](./Introduction)
 - [Feature Set](./Feature-Set)
