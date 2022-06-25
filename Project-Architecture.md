@@ -1,0 +1,3 @@
+Automatarium is built as a webapp targeting modern browsers with a focus on UX and useability. Following modern conventions, the frontend and backend are split into seperate software applications.
+
+The automatarium repository is a monorepo containing multiple sub-projects. Currently the automatarium repo houses the [frontend React.JS app](./Frontend-Summary.md), [backend Express.JS app](./Backend-Summary.md) and [various typescript packages](./Packages-Summary.md). These are linked together and built using the yarn package managers workspaces feature. Please refer to the `README` for instructions on how to use yarn for building and running the project.
