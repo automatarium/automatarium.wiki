@@ -18,4 +18,3 @@
   - [JFLAP Translator Package](./JFLAP-Translator-Package)
 - [Future Plans](./Future-Plans)
   - [Design](./Future-Plans#Design)
-- ~~[User Testing Methodology](./User-Testing.hidden)~~
