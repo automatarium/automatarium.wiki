@@ -64,7 +64,7 @@ Handles creating transitions when the user clicks and drags between two states o
 ### `useTransitionSelection.js`
 Handles selecting transitions in response to a user click interaction. Uses the `useResourceSelection` hook. 
 
-### Project Management Hooks
+## Project Management Hooks
 Hooks for saving and syncing automatarium projects.
 
 ### `useSyncCurrentProject.js`
@@ -85,7 +85,7 @@ Listens for context menu events raised by actions and raises the appropriate con
 ### `useImageExport.js`
 Contains the logic for exporting images generated from projects. 
 
-## :egg:
+## :egg: Eggs
 Hooks which may or may not be implementing various easter :egg:s.
 
 ### `useDibEgg.js`
