@@ -1,0 +1,1 @@
+Automatarium is licensed under MIT
