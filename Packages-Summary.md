@@ -1,0 +1,3 @@
+Automatarium has split some generic functionality into separate javascript packages to reduce coupling and allow these packages to be used in other projects without the Automatarium frontend.
+
+There are currently 2 packages, `@automatarium/jflap-translator` in the `packages/jflap-translator` folder, and `@automatarium/simulation` in the `packages/simulation` folder. The [jflap-translator](./JFLAP-Translator-Package) package is designed to convert between JFLAP and Automatarium file formats. The [simulation](./Simulation-Package) package is designed to test inputs on different types of graphs, currently finite automata simulation is implemented.
