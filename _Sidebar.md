@@ -1,10 +1,15 @@
 # [Automatarium Wiki](./Home)
+
 ## User Guide
+
 - [Introduction](./Introduction)
+- [Guide: Creating a Finite Automaton](./Guide:-Creating-a-Finite-Automaton)
 - [Feature Set](./Feature-Set)
 - [Hotkeys](./Hotkeys)
+- [Frequently Asked Questions (FAQ)](./Frequently-Asked-Questions)
 
 ## Contributor Guide
+
 - [Project Architecture](./Project-Architecture)
 - [Frontend](./Frontend-Summary)
   - [Folder Structure](./Frontend-Folder-Structure)
