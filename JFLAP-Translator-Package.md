@@ -59,7 +59,7 @@ While Automatarium contains all of the above information, there are some changes
     "text": "This is a comment" // text to appear in a comment
     "x": 150, // x position
     "y": 150, // y position
-  }]
+  }],
   "tests": {
     "single": "abcd" // input to be loaded into input trace
     "batch": [ // inputs to be loaded into multi run
@@ -68,7 +68,7 @@ While Automatarium contains all of the above information, there are some changes
       "abc",
       "abcd"
     ]
-  }
+  },
   "initialState": 0, // state id corresponding to initial state
   "meta": { // metadata relating to the project
     "name": "project name",
