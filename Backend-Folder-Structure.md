@@ -1,4 +1,4 @@
-### 'src/controllers'
+### `src/controllers`
 Contains the possible functionality for each database document type
 
 ### 'src/interfaces'
