@@ -1,26 +1,26 @@
 ### `src/controllers`
 Contains the possible functionality for each database document type
 
-### 'src/interfaces'
+### `src/interfaces`
 Defines the database document interface types
 
-### 'src/models'
+### `src/models`
 Defines the database document models including field types and validation
 
-### 'src/routes'
+### `src/routes`
 Configures the routes and associated method for each database document type
 
-### 'src/app'
+### `src/app`
 Instantiates model routes, middleware and database connection via Mongoose 
 
-### 'src/config'
+### `src/config`
 Defines database, server and Firebase configuration
 
-### 'src/firebaseAdmin'
+### `src/firebaseAdmin`
 Connects to Firebase via Firebase authentication account
 
-### 'src/middleware'
+### `src/middleware`
 Authenticates users on incoming requests via the authorization header
 
-### 'src/types'
+### `src/types`
 Defines typescript each custom types
