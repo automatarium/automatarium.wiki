@@ -16,6 +16,7 @@
   - [Stores](./React-Stores)
   - [Custom Hooks](./React-Hooks)
 - [Backend](./Backend-Summary)
+  - [Folder Structure](./Backend-Folder-Structure)
 - [Packages](./Packages-Summary)
   - [Simulation Package](./Simulation-Package)
     - [Building Instructions](./Simulation-Package#Building-Instructions)
