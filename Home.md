@@ -4,7 +4,7 @@ Hi there! Welcome to the Automatarium wiki! Need help using the site? Check out 
 
 For more information on the inspiration, process and technical details of Automatarium, check out our technical report!
 
-[View the report](./automatarium_technical_report.pdf)
+[Download the report](./automatarium_technical_report.pdf)
 
 ## User Guide
 
