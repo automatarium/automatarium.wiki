@@ -1,5 +1,11 @@
 Hi there! Welcome to the Automatarium wiki! Need help using the site? Check out the user guide below. Want to help contribute? See our contributor guide with details about the folder structure and packages used.
 
+## Technical Report
+
+For more information on the inspiration, process and technical details of Automatarium, check out our technical report!
+
+[View the report](./automatarium_technical_report.pdf)
+
 ## User Guide
 
 Find out how to use Automatarium including advanced features!
