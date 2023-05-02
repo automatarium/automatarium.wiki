@@ -26,9 +26,9 @@ Simple component to display the footer on the landing page of the application.
 
 This component retrieves and renders project data including states, transitions, and comments in their respective positions and directions.
 
-##`asdf.js`
+## `asdf.js`
 
-#`asdf.js`
+# `asdf.js`
 
-###`asdff.js`
+### `asdff.js`
 
