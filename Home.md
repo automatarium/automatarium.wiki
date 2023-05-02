@@ -25,7 +25,7 @@ Learn how the Automatarium project is structured, how the internals fit together
   - [Folder Structure](./Frontend-Folder-Structure)
   - [Stores](./React-Stores)
   - [Custom Hooks](./React-Hooks)
-  - [Components]
+  - [Components](./React-Components)
 - [Backend](./Backend-Summary)
   - [Folder Structure](./Backend-Folder-Structure)
 - [Packages](./Packages-Summary)
