@@ -69,6 +69,45 @@ Styling component for the menu bar
 ### `Modal`
  To do: describe what this does
 
+### `Preference`
+Component to display information with a label and a description.
+
+### `ProjectCard`
+Used when needing to draw a project card 
+
+### `SectionLabel`
+Used to split up different sections and give them headings.
+
+### `SelectionBox`
+This component draws a selection box that follows the mouse drag, and selects states, transitions, or comments based on the box's X/Y coordinates.
+
+### `Sidebar`
+Used to create styled buttons.
+
+### `Sidepanel`
+Responsible for drawing the sidepanel to the right of the editor panel, and the opening and closing of it.
+
+### `Spinner`
+A simple component that draws a loading-style icon where one is needed.
+
+### `StateCircle`
+This component draws state circles on the editor panel and dispatches custom mouse events when clicked.
+
+### `Switch`
+Adds a toggleable switch on the screen.
+
+### `Table`
+Global styling component for the table element.
+
+### `Toolbar`
+This component draws and manages the toolbar on the left side of the screen, sets the active tool based on user clicks, and allows custom tool functions via hooks and animations via Lottie files and Lucide-react icons.
+
+### `Tracepreview`
+Implementation of tracepreview in testing lab.
+
+### `TransitionSet`
+This component draws and handles mouse events for transitions and provides custom events 'transition:mouseup' and 'transition:mousedown'.
+
 
 
 
