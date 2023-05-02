@@ -9,6 +9,13 @@ The comment tool enables the user to draw a rectangle with their text and intera
 ### `ContextMenus.js`
 
 The code produces custom right-click menus with JSON-like arrays for context-specific components, utilizing the useActions hook to define the functionality of each menu item, and useEvent to detect and display the appropriate dropdown menu.
+      
+
+
+
+
+
+
 
 ### `Dropdown.js`
 
