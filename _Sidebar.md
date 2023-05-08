@@ -15,7 +15,7 @@
   - [Folder Structure](./Frontend-Folder-Structure)
   - [Stores](./React-Stores)
   - [Custom Hooks](./React-Hooks)
-  - [Components] (./React-Components)
+  
 - [Backend](./Backend-Summary)
   - [Folder Structure](./Backend-Folder-Structure)
 - [Packages](./Packages-Summary)
