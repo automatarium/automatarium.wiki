@@ -17,4 +17,6 @@ The file uses the following structure:
     - A youtube embedable link. Please use the share -> URL function on youtube as the app will validate that it includes `youtu.be` in the URL
 - if type is 'section'
   - `items`: (items | section)[]
-    - Subitems of the section. You may recursively add sections until you don't want anymore.
+    - Subitems of the section. You may add sections until you don't want anymore.
+
+In essence you can treat sections as folders and items as files.
