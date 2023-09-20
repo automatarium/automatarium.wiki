@@ -15,7 +15,7 @@
   - [Folder Structure](./Frontend-Folder-Structure)
   - [Stores](./React-Stores)
   - [Custom Hooks](./React-Hooks)
-
+- [Tutorial Videos](./Tutorial-Videos)
 - [Packages](./Packages-Summary)
   - [Simulation Package](./Simulation-Package)
     - [Building Instructions](./Simulation-Package#Building-Instructions)
