@@ -1,0 +1,20 @@
+Tutorial videos can be updated using the json file at `frontend/src/config/tutorials-manifest.json`.
+
+The file uses the following structure:
+
+- id: string
+  - Some identifier that is unique amonst siblings. This will show up as a query in the URL
+- title: string
+  - The title
+- description?: string
+  - This will appear in the card and its page
+- thumbnail?: string
+  - Will display an image if a URL is provided
+- type: 'item' | 'section'
+  - *IMPORTANT* Tells the app if this is a leaf or a parent node
+- if type is 'item'
+  - link: string
+    - A youtube embedable link. Please use the share -> URL function on youtube as the app will validate that it includes `youtu.be` in the URL
+- if type is 'section'
+  - items: (items | section)[]
+    - Subitems of the section. You may recursively add sections until you don't want anymore.
