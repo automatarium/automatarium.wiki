@@ -6,8 +6,10 @@ The file uses the following structure:
   - Some identifier that is unique amonst siblings. This will show up as a query in the URL
 - `title`: string
   - The title
+- `blurb?`: string
+  - This will appear in the car
 - `description?`: string
-  - This will appear in the card and its page
+  - This will appear in its page
 - `thumbnail?`: string
   - Will display an image if a URL is provided. Provided they are small, an option could be to push them into the repository and get the the image URL from GitHub
 - `type`: 'item' | 'section'
