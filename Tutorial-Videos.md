@@ -7,7 +7,7 @@ The file uses the following structure:
 - `title`: string
   - The title
 - `blurb?`: string
-  - This will appear in the car
+  - This will appear in the card
 - `description?`: string
   - This will appear in its page
 - `thumbnail?`: string
