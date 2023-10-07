@@ -10,14 +10,8 @@ The `Editor` page contains the `GraphView` SVG component to which states, transi
 
 Various external libraries are used in the frontend portion of Automatarium. This section provides a breakdown of how each are used. To see the package versions please consult `/frontend/package.json`.
 
-### `axios`
-Axios is a HTTP client that provides a convenient API for making HTTP requests. We use it to make requests to the automatarium backend server. We set an 'interceptor' on a shared axios instance which adds an Authorisation header to each message sent out for authentication purposes. The axios instance is created and exported from `/frontend/src/services/index.js`
-
 ### `dayjs`
 DayJS provides various date parsing utilities and has a very small size footprint. It has the same API as the popular momentjs.
-
-### `firebase`
-The firebase package provides helpful high-level utilities for interfacing with the firebase service. We use firebase for user authentication.
 
 ### `goober`
 Goober is a super lightweight css-in-js solution that allows components to be wrapped with localised css-styles. Usage of goober is very similar to libraries such as `styled`, `styled-components` and `@emotion/styled`.
@@ -33,6 +27,9 @@ Lodash is used throughout for utility methods so that we don't have to recreate 
 
 ### `lucide-react`
 The react variant of the lucide icon library is used to provide SVG icons throughout the project. Check out [lucide's website](https://lucide.dev) for a browsable list of available icons.
+
+### `msgpack`
+Used to compress JSON data when importing and exporting projects.
 
 ### `react-a11y-dialog`
 The react-a11y-dialog package is used to provide accessible modals in React. Check the `Modal` component to see how it is used and `Login.Modal` in `/src/pages/Login.js` for an example of how to use it.
