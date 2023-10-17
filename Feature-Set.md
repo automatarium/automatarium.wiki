@@ -1,8 +1,8 @@
 ## Current Feature Set
 
-- NFA creation
-- NFA simulation
-- Import simple JFLAP NFAs
+- FSA, PDA, and TM creation
+- FSA, PDA, and TM simulation
+- Import JFLAP automata
 - Import/Export JSON
 - UI Menu features
 
@@ -15,6 +15,13 @@
 - Drag existing states and transitions
 - Delete existing states and transitions
 - Create and edit comments
+
+## Transitions
+
+- Edit transition group
+- Multiple inputs per transition
+- Transition endpoint dragging
+- Exclusion inputs
 
 ## Dynamic View
 
@@ -29,16 +36,29 @@
 - Trace through an execution
 - Show trace tape
 - Multi-run
+- View PDA stack
+
+## Stepping Lab
+
+- Display execution on automaton itself
+- Visualise non-deterministic paths
 
 ## File info
 
-- Automaton alphabet
+- Input alphabet
+- Stack alphabet
 - Transition function table
 - State transition table
+
+## Templates
+
+- Store reusable components
+- Delete template
 
 ## Settings
 
 - Change the state identifier
+- Change the default OR operator
 - Change the file colour
 - Enable/disable the grid snapping
 - Use dark/light theme
