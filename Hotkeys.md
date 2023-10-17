@@ -39,7 +39,7 @@ There are many hotkeys available in Automatarium to make creating and navigating
 | Copy            | <kbd>Ctrl</kbd> <kbd>C</kbd> | <kbd>⌘</kbd> <kbd>C</kbd> |
 | Paste           | <kbd>Ctrl</kbd> <kbd>V</kbd> | <kbd>⌘</kbd> <kbd>V</kbd> |
 | Select all      | <kbd>Ctrl</kbd> <kbd>A</kbd> | <kbd>⌘</kbd> <kbd>A</kbd> |
-| Clear selection | <kbd>Ctrl</kbd> <kbd>D</kbd> | <kbd>⌘</kbd> <kbd>D</kbd> |
+| Clear selection | <kbd>Esc</kbd>               | <kbd>Esc</kbd>            |
 | Select multiple | <kbd>Shift</kbd>             | <kbd>⇧</kbd>              |
 | Delete          | <kbd>Backspace</kbd>         | <kbd>⌫</kbd>              |
 
@@ -53,8 +53,10 @@ There are many hotkeys available in Automatarium to make creating and navigating
 | Zoom to fit           | <kbd>Shift</kbd> <kbd>F</kbd>                       | <kbd>⇧</kbd> <kbd>F</kbd>                           |
 | Fullscreen            | <kbd>F11</kbd>                                      | <kbd>F11</kbd>                                      |
 | Testing lab           | <kbd>Shift</kbd> <kbd>1</kbd>                       | <kbd>⇧</kbd> <kbd>1</kbd>                           |
-| File info             | <kbd>Shift</kbd> <kbd>2</kbd>                       | <kbd>⇧</kbd> <kbd>2</kbd>                           |
-| File options          | <kbd>Shift</kbd> <kbd>3</kbd>                       | <kbd>⇧</kbd> <kbd>3</kbd>                           |
+| Stepping lab          | <kbd>Shift</kbd> <kbd>2</kbd>                       | <kbd>⇧</kbd> <kbd>2</kbd>                           |
+| File info             | <kbd>Shift</kbd> <kbd>3</kbd>                       | <kbd>⇧</kbd> <kbd>3</kbd>                           |
+| File options          | <kbd>Shift</kbd> <kbd>4</kbd>                       | <kbd>⇧</kbd> <kbd>4</kbd>                           |
+| Templates             | <kbd>Shift</kbd> <kbd>5</kbd>                       | <kbd>⇧</kbd> <kbd>5</kbd>                           |
 | Move view             | <kbd>←</kbd> <kbd>↑</kbd> <kbd>→</kbd> <kbd>↓</kbd> | <kbd>←</kbd> <kbd>↑</kbd> <kbd>→</kbd> <kbd>↓</kbd> |
 | Drag without snapping | <kbd>Alt</kbd>                                      | <kbd>⌥</kbd>                                        |
 
