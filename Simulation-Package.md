@@ -24,6 +24,8 @@ Please note that yarn build will run the following commands in the script:
 
 `yarn dev` - starts a dev server at https://localhost:1234
 
+`yarn test` - runs the test script, more information is provided below.
+
 ## Testing
 The testing of this package takes place using the [`jest`](https://www.npmjs.com/package/jest) library. These tests can be executed by changing directory to the root of the simulation package, and running the `yarn test` command. Each automated test will run and display the summary statistics of the passing and failing tests. For a more detailed breakdown, the `--verbose` flag can be added to the command to display each of the tests, its pass/fail status, and time taken to run the test.
 
