@@ -8,7 +8,21 @@ This resolved graph is then passed into the `simulateFSAGraph()` recursive funct
 The above steps happen one state at a time, branching off to possible states until a possible path to a final state is found, or the search completes without having found a path to a final state.
 
 ## Building Instructions
+Automatarium uses yarn as our javascript package manager. In order to get started, it is recommended to ensure that you have yarn installed in your system via `npm install -g corepack` in your terminal. Once you have done so, you can run `corepack enable` to activate yarn in your system. 
 
+Now navigate to the root directory of your project and run `yarn` to download all the dependencies for automatarium. Once all of the dependencies are installed, you should now be able to build automatarium via `yarn build`. You will know it is successful if you see the image below:
+
+<img width="620" alt="Screenshot 2025-05-27 at 2 24 01 am" src="https://github.com/user-attachments/assets/26faddc6-b424-405e-b16c-82e0aac45c85" />
+
+Please note that yarn build will run the following commands in the script:
+
+`yarn lint` - runs eslint to check for any style issues within .js, .ts and .tsx files
+
+`yarn lint fix` - runs eslint to resolve any style issues within .js, .ts and .tsx files
+
+`yarn check:types` - scans for any type errors in .ts and .tsx files
+
+`yarn dev` - starts a dev server at https://localhost:1234
 
 ## Testing
 The testing of this package takes place using the [`jest`](https://www.npmjs.com/package/jest) library. These tests can be executed by changing directory to the root of the simulation package, and running the `yarn test` command. Each automated test will run and display the summary statistics of the passing and failing tests. For a more detailed breakdown, the `--verbose` flag can be added to the command to display each of the tests, its pass/fail status, and time taken to run the test.
